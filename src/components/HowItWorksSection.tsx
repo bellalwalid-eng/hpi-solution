@@ -25,7 +25,7 @@ export default function HowItWorksSection() {
   ];
 
   return (
-    <section id="how-it-works" className="py-28 relative overflow-hidden" style={{ background: 'linear-gradient(180deg, #26215C 0%, #1a1645 50%, #26215C 100%)' }}>
+    <section id="how-it-works" className="py-16 sm:py-28 relative overflow-hidden" style={{ background: 'linear-gradient(180deg, #26215C 0%, #1a1645 50%, #26215C 100%)' }}>
       {/* Background image with overlay */}
       <div className="absolute inset-0 z-0 opacity-20">
         <Image src="/automation_visual.png" alt="" fill className="object-cover object-center" />
@@ -36,7 +36,7 @@ export default function HowItWorksSection() {
       <div className="absolute top-20 left-10 w-64 h-64 bg-primary-500/10 rounded-full blur-[80px] pointer-events-none" />
       <div className="absolute bottom-10 right-10 w-48 h-48 bg-secondary-600/10 rounded-full blur-[60px] pointer-events-none" />
 
-      <div className="max-w-7xl mx-auto px-6 relative z-10">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 relative z-10">
         <div className="text-center mb-20 reveal">
           <div className="inline-block px-4 py-1 rounded-full bg-accent/10 border border-accent/30 text-accent text-sm font-semibold mb-4">
             Simple • Rapide • Efficace
@@ -56,7 +56,7 @@ export default function HowItWorksSection() {
           {steps.map((step, index) => (
             <div
               key={index}
-              className={`reveal reveal-delay-${index + 1} relative z-10 card-3d glass-panel-dark rounded-2xl p-8 border border-primary-500/20 group`}
+              className={`reveal reveal-delay-${index + 1} relative z-10 card-3d glass-panel-dark rounded-2xl p-6 sm:p-8 border border-primary-500/20 group`}
             >
               {/* Step number badge */}
               <div className={`w-14 h-14 rounded-2xl bg-gradient-to-br ${step.color} flex items-center justify-center mb-6 relative shadow-lg group-hover:scale-110 transition-transform duration-500`}>

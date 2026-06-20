@@ -11,10 +11,10 @@ export const translations = {
       lang: "Langue"
     },
     hero: {
-      badge: "La 1ère Agence d'Automatisation IA en Algérie",
-      title1: "Automatisez votre business avec",
-      title2: "l'IA",
-      desc: "Moins de travail manuel. Plus de ventes. 100% automatisé. Laissez nos agents intelligents transformer votre entreprise à Mostaganem et partout en Algérie.",
+      badge: "La première solution d’automatisation IA pour les professionnels en Algérie.",
+      title1: "Moins de travail manuel.",
+      title2: "Plus de ventes.",
+      desc: "Nos agents IA répondent à vos prospects, qualifient les demandes et assurent le suivi automatiquement, 24h/24, afin que vous puissiez vous concentrer sur le développement de votre entreprise à Mostaganem et partout en Algérie.",
       cta1: "Parler sur WhatsApp",
       cta2: "Voir démo",
       availability: "Disponibilité 24/7",
@@ -22,7 +22,9 @@ export const translations = {
       sales: "Ventes",
       generated: "Générées",
       responseTime: "Temps de réponse",
-      underSecond: "< 1 seconde"
+      underSecond: "< 1 seconde",
+      forWho: "Fait pour vous si vous êtes :",
+      sectors: ["🏥 Cabinet médical", "🛍️ E-commerçant", "💄 Cosmétique", "🏠 Immobilier", "🍕 Restaurant", "🎓 Formation", "⚖️ Avocat / Notaire", "🏋️ Salle de sport"]
     },
     services: {
       title1: "Nos Solutions",
@@ -97,9 +99,12 @@ export const translations = {
     },
     demo: {
       badge: "Simulation en Temps Réel",
-      title1: "Une expérience client",
-      title2: "parfaite",
-      desc: "Pendant que vous vous concentrez sur le développement de votre entreprise, nos agents IA gèrent les ventes, le support et la prise de rendez-vous avec la fluidité d'un humain.",
+      title1: "Une expérience client plus rapide",
+      title2: "et plus efficace.",
+      desc: "Nos agents IA répondent instantanément à vos prospects, 24h/24, et prennent en charge les conversations sans interruption. Ils qualifient automatiquement les demandes, filtrent les clients intéressés et assurent le suivi pour ne laisser aucune opportunité vous échapper.",
+      tab1: "E-commerce",
+      tab2: "Agent Immobilier",
+      tab3: "Cabinet Médical",
       point1: "Réponses en moins de 2 secondes",
       point2: "Comprend le contexte et l'intention",
       point3: "Connecté à votre base de données",
@@ -177,9 +182,9 @@ export const translations = {
     },
     hero: {
       badge: "The 1st AI Automation Agency in Algeria",
-      title1: "Automate your business with",
-      title2: "AI",
-      desc: "Less manual work. More sales. 100% automated. Let our intelligent agents transform your business in Mostaganem and across Algeria.",
+      title1: "Less manual work.",
+      title2: "More sales.",
+      desc: "Our AI agents answer your prospects, qualify inquiries and follow up automatically, 24/7, so you can focus on growing your business in Mostaganem and all over Algeria.",
       cta1: "Chat on WhatsApp",
       cta2: "Watch Demo",
       availability: "24/7 Availability",
@@ -187,7 +192,9 @@ export const translations = {
       sales: "Sales",
       generated: "Generated",
       responseTime: "Response Time",
-      underSecond: "< 1 second"
+      underSecond: "< 1 second",
+      forWho: "Built for you if you are:",
+      sectors: ["🏥 Medical Office", "🛍️ E-commerce", "💄 Cosmetics", "🏠 Real Estate", "🍕 Restaurant", "🎓 Training", "⚖️ Lawyer / Notary", "🏋️ Gym"]
     },
     services: {
       title1: "Our Smart",
@@ -262,9 +269,12 @@ export const translations = {
     },
     demo: {
       badge: "Real-Time Simulation",
-      title1: "A perfect customer",
-      title2: "experience",
-      desc: "While you focus on growing your business, our AI agents handle sales, support, and bookings with human-like fluidity.",
+      title1: "A faster and",
+      title2: "more efficient experience",
+      desc: "Our AI agents instantly reply to your prospects 24/7, handling conversations without interruption. They automatically qualify requests, filter interested clients, and follow up to ensure no opportunity slips away.",
+      tab1: "E-commerce",
+      tab2: "Real Estate",
+      tab3: "Medical Clinic",
       point1: "Responses in under 2 seconds",
       point2: "Understands context and intent",
       point3: "Connected to your database",
@@ -342,9 +352,9 @@ export const translations = {
     },
     hero: {
       badge: "أول وكالة لأتمتة الذكاء الاصطناعي في الجزائر",
-      title1: "أتمت عملك باستخدام",
-      title2: "الذكاء الاصطناعي",
-      desc: "عمل يدوي أقل. مبيعات أكثر. أتمتة بنسبة 100%. دع وكلاءنا الأذكياء يغيرون شركتك في مستغانم وفي جميع أنحاء الجزائر.",
+      title1: "عمل يدوي أقل.",
+      title2: "مبيعات أكثر.",
+      desc: "يقوم وكلاء الذكاء الاصطناعي لدينا بالرد على عملائك المحتملين، وتأهيل الطلبات ومتابعتها تلقائيًا، على مدار 24 ساعة، لتتمكن من التركيز على تطوير عملك في مستغانم وكافة أنحاء الجزائر.",
       cta1: "تحدث على واتساب",
       cta2: "شاهد العرض",
       availability: "متوفر 24/7",
@@ -352,7 +362,9 @@ export const translations = {
       sales: "المبيعات",
       generated: "المحققة",
       responseTime: "وقت الاستجابة",
-      underSecond: "أقل من ثانية"
+      underSecond: "أقل من ثانية",
+      forWho: "مصمم لك إذا كنت:",
+      sectors: ["🏥 عيادة طبية", "🛍️ تجارة إلكترونية", "💄 تجميل", "🏠 عقارات", "🍕 مطعم", "🎓 تكوين", "⚖️ محامي / موثق", "🏋️ نادي رياضي"]
     },
     services: {
       title1: "حلولنا",
@@ -427,9 +439,12 @@ export const translations = {
     },
     demo: {
       badge: "محاكاة في الوقت الفعلي",
-      title1: "تجربة عملاء",
-      title2: "مثالية",
-      desc: "بينما تركز أنت على تنمية عملك، يتولى وكلاؤنا الأذكياء إدارة المبيعات والدعم والحجوزات بسلاسة بشرية.",
+      title1: "تجربة عملاء أسرع",
+      title2: "وأكثر كفاءة",
+      desc: "يرد وكلاء الذكاء الاصطناعي لدينا فوراً على عملائك المحتملين على مدار الساعة، ويتولون المحادثات دون انقطاع. يقومون بتأهيل الطلبات تلقائياً، وتصفية العملاء المهتمين، والمتابعة لضمان عدم ضياع أي فرصة.",
+      tab1: "تجارة إلكترونية",
+      tab2: "وكيل عقاري",
+      tab3: "عيادة طبية",
       point1: "ردود في أقل من ثانيتين",
       point2: "يفهم السياق والنية",
       point3: "متصل بقاعدة بياناتك",
@@ -500,7 +515,7 @@ export const translations = {
 
 export type TranslationKey = 
   | "nav.services" | "nav.process" | "nav.useCases" | "nav.demo" | "nav.contact" | "nav.lang"
-  | "hero.badge" | "hero.title1" | "hero.title2" | "hero.desc" | "hero.cta1" | "hero.cta2" | "hero.availability" | "hero.deployment" | "hero.sales" | "hero.generated" | "hero.responseTime" | "hero.underSecond"
+  | "hero.badge" | "hero.title1" | "hero.title2" | "hero.desc" | "hero.cta1" | "hero.cta2" | "hero.availability" | "hero.deployment" | "hero.sales" | "hero.generated" | "hero.responseTime" | "hero.underSecond" | "hero.forWho"
   | "services.title1" | "services.title2" | "services.desc" | "services.priority"
   | "services.s1_title" | "services.s1_desc" | "services.s1_gain" | "services.s2_title" | "services.s2_desc" | "services.s2_gain" | "services.s3_title" | "services.s3_desc" | "services.s3_gain" | "services.s4_title" | "services.s4_desc" | "services.s4_gain" | "services.s5_title" | "services.s5_desc" | "services.s5_gain" | "services.s6_title" | "services.s6_desc" | "services.s6_gain"
   | "process.title1" | "process.title2" | "process.desc" | "process.step1_title" | "process.step1_desc" | "process.step2_title" | "process.step2_desc" | "process.step3_title" | "process.step3_desc"
@@ -508,7 +523,7 @@ export type TranslationKey =
   | "usecases.uc1_title" | "usecases.uc1_prob" | "usecases.uc1_sol" | "usecases.uc1_res" | "usecases.uc2_title" | "usecases.uc2_prob" | "usecases.uc2_sol" | "usecases.uc2_res"
   | "usecases.uc3_title" | "usecases.uc3_prob" | "usecases.uc3_sol" | "usecases.uc3_res" | "usecases.uc4_title" | "usecases.uc4_prob" | "usecases.uc4_sol" | "usecases.uc4_res" | "usecases.uc5_title" | "usecases.uc5_prob" | "usecases.uc5_sol" | "usecases.uc5_res"
   | "results.stat1" | "results.stat1_text" | "results.stat2" | "results.stat2_text" | "results.stat3" | "results.stat3_text"
-  | "demo.badge" | "demo.title1" | "demo.title2" | "demo.desc" | "demo.point1" | "demo.point2" | "demo.point3" | "demo.point4" | "demo.auto" | "demo.placeholder"
+  | "demo.badge" | "demo.title1" | "demo.title2" | "demo.desc" | "demo.point1" | "demo.point2" | "demo.point3" | "demo.point4" | "demo.auto" | "demo.placeholder" | "demo.tab1" | "demo.tab2" | "demo.tab3"
   | "testimonials.title1" | "testimonials.title2" | "testimonials.title3" | "testimonials.desc"
   | "cta.title1" | "cta.title2" | "cta.desc" | "cta.btn1" | "cta.btn2" | "cta.note"
   | "footer.desc" | "footer.sol_title" | "footer.sol1" | "footer.sol2" | "footer.sol3" | "footer.sol4" | "footer.contact_title" | "footer.address" | "footer.lang_title" | "footer.copyright" | "footer.privacy" | "footer.legal"

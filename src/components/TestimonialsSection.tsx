@@ -55,14 +55,14 @@ export default function TestimonialsSection() {
   ];
 
   return (
-    <section className="testimonials-section py-28 relative" style={{ background: 'linear-gradient(180deg, #20195a 0%, #26215C 100%)' }}>
+    <section className="testimonials-section py-16 sm:py-28 relative" style={{ background: 'linear-gradient(180deg, #20195a 0%, #26215C 100%)' }}>
       {/* Background AI visual */}
       <div className="absolute inset-0 z-0 opacity-10">
         <Image src="/ai_network_bg.png" alt="" fill className="object-cover object-center" />
         <div className="absolute inset-0 bg-gradient-to-b from-[#20195a] via-transparent to-[#26215C]" />
       </div>
 
-      <div className="max-w-7xl mx-auto px-6 relative z-10">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 relative z-10">
         <div className="text-center mb-16 reveal">
           <div className="inline-block px-4 py-1 rounded-full bg-primary-700/30 border border-primary-500/30 text-primary-300 text-sm font-semibold mb-4">
             Témoignages
@@ -75,11 +75,11 @@ export default function TestimonialsSection() {
           <p className="text-lg text-primary-100/80 max-w-2xl mx-auto">{t("testimonials.desc")}</p>
         </div>
 
-        <div className="grid md:grid-cols-3 gap-8">
+        <div className="grid sm:grid-cols-2 md:grid-cols-3 gap-6 sm:gap-8">
           {testimonials.map((test, i) => (
             <div
               key={i}
-              className="reveal card-3d glass-panel-dark rounded-2xl p-8 border border-primary-500/20 relative overflow-hidden group"
+              className="reveal card-3d glass-panel-dark rounded-2xl p-6 sm:p-8 border border-primary-500/20 relative overflow-hidden group"
               style={{ transitionDelay: test.delay }}
             >
               {/* Background glow on hover */}

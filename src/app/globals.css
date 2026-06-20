@@ -107,6 +107,41 @@
   to { opacity: 1; transform: translateY(0); }
 }
 
+@keyframes marquee {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee 18s linear infinite;
+}
+.animate-marquee:hover { animation-play-state: paused; }
+
+/* Fade edges for marquee track */
+.marquee-track {
+  position: relative;
+  overflow: hidden;
+}
+.marquee-track::before,
+.marquee-track::after {
+  content: '';
+  position: absolute;
+  top: 0; bottom: 0;
+  width: 80px;
+  z-index: 2;
+  pointer-events: none;
+}
+.marquee-track::before {
+  left: 0;
+  background: linear-gradient(to right, #26215C, transparent);
+}
+.marquee-track::after {
+  right: 0;
+  background: linear-gradient(to left, #26215C, transparent);
+}
+
 :root { color-scheme: dark; }
 
 body {
@@ -242,3 +277,20 @@ body {
 ::-webkit-scrollbar-track { background: #1a1645; }
 ::-webkit-scrollbar-thumb { background: #534AB7; border-radius: 3px; }
 ::-webkit-scrollbar-thumb:hover { background: #7F77DD; }
+
+/* ── Mobile safety: prevent horizontal overflow ── */
+html, body {
+  overflow-x: hidden;
+  max-width: 100%;
+}
+
+/* Ensure all sections don't overflow on mobile */
+section {
+  overflow-x: hidden;
+}
+
+/* Fix text sizing on iOS */
+* {
+  -webkit-text-size-adjust: 100%;
+}
+

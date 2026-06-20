@@ -80,7 +80,7 @@ export default function TrustSection() {
       <div className="absolute inset-0 bg-gradient-to-b from-[#1e1a52] to-[#26215C]" />
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(127,119,221,0.08)_0%,transparent_70%)]" />
 
-      <div className="relative z-10 max-w-7xl mx-auto px-6">
+      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6">
         {/* Header */}
         <motion.div
           initial={{ opacity: 0, y: 30 }}

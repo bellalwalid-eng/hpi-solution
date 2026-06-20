@@ -39,6 +39,7 @@ export default function Home() {
     <main className="flex min-h-screen flex-col">
       <Navbar />
       <HeroSection />
+      <DemoSection />
       <TrustSection />
       <ServicesSection />
       <AgentsSection />
@@ -46,7 +47,6 @@ export default function Home() {
       <UseCasesSection />
       <ResultsSection />
       <WizardSection />
-      <DemoSection />
       <ComparisonSection />
       <CtaSection />
       <Footer />

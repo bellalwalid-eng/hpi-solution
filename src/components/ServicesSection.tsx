@@ -41,14 +41,14 @@ export default function ServicesSection() {
   ];
 
   return (
-    <section id="services" className="py-28 relative" style={{ background: 'linear-gradient(180deg, #26215C 0%, #1e1950 100%)' }}>
+    <section id="services" className="py-16 sm:py-28 relative" style={{ background: 'linear-gradient(180deg, #26215C 0%, #1e1950 100%)' }}>
       <div className="absolute top-0 inset-x-0 section-divider" />
 
       {/* Background orbs */}
       <div className="absolute top-1/4 right-0 w-80 h-80 bg-primary-500/8 rounded-full blur-[100px] pointer-events-none" />
       <div className="absolute bottom-1/4 left-0 w-64 h-64 bg-secondary-600/8 rounded-full blur-[80px] pointer-events-none" />
 
-      <div className="max-w-7xl mx-auto px-6">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6">
         {/* Header */}
         <div className="text-center mb-16 reveal">
           <div className="inline-block px-4 py-1 rounded-full bg-secondary-600/15 border border-secondary-400/30 text-secondary-400 text-sm font-semibold mb-4">
@@ -62,7 +62,7 @@ export default function ServicesSection() {
         </div>
 
         {/* Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
           {services.map((service, index) => (
             <div
               key={index}

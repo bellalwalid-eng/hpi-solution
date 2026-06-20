@@ -7,8 +7,8 @@ export default function Footer() {
   const { t, setLanguage, language, dir } = useLanguage();
 
   return (
-    <footer className="bg-[#151236] border-t border-primary-800 pt-20 pb-10">
-      <div className="max-w-7xl mx-auto px-6">
+    <footer className="bg-[#151236] border-t border-primary-800 pt-12 sm:pt-20 pb-10">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
           {/* Brand */}
           <div className="lg:col-span-1">

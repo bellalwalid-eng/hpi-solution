@@ -4,7 +4,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "HPI SOLUTION - Agence d'Automatisation IA Premium",
-  description: "Automatisez votre business avec l'IA. Moins de travail manuel. Plus de ventes. Solutions d'IA 100% automatisées pour PME, e-commerce, et médical en Algérie.",
+  description: "Nos agents IA répondent à vos prospects, qualifient les demandes et assurent le suivi automatiquement, 24h/24 en Algérie. Moins de travail manuel, plus de ventes.",
   keywords: "IA, Automatisation, Algérie, Mostaganem, Agence IA, E-commerce, Chatbot, Assistant virtuel",
 };
 
